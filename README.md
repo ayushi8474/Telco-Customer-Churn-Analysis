@@ -33,6 +33,14 @@ Source: Kaggle — IBM Telco Customer Churn Dataset.
 - Month-to-month contract customers showed a churn rate of **42.7%**, compared with **2.8%** for two-year contract customers.
 - Customers in their first year had a churn rate of **47.4%**, compared with **14.0%** among customers with over two years of tenure.
 - Customers without technical support had a churn rate of **41.6%**, compared with **15.2%** among those with technical support.
+  
+## Conclusion
+
+The analysis highlights that customer churn is strongly associated with contract type, customer tenure and the availability of technical support.
+
+Customers on month-to-month contracts and those in their first year of service demonstrate considerably higher churn rates. The findings suggest that improving early customer engagement, strengthening retention strategies and evaluating support services could help reduce customer attrition.
+
+This project demonstrates how Python, SQL, Excel and Tableau can be used together to transform raw customer data into meaningful business insights.
 
 ## Interactive Tableau Dashboard
 
